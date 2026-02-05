@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { supabase } from "./lib/supabaseClient";
+import AdminDashboard from "./AdminDashboard";
 
 const BRAND = {
   caribbean: "#006D77",
@@ -529,6 +530,7 @@ function ProgressBar({ current, total }) {
 
 export default function SuiviQuiz() {
   const [phase, setPhase] = useState("intro");
+  const [isAdmin, setIsAdmin] = useState(false);
   const [email, setEmail] = useState("");
   const [emailError, setEmailError] = useState("");
   const [currentQ, setCurrentQ] = useState(0);
@@ -542,6 +544,12 @@ export default function SuiviQuiz() {
 
   useEffect(() => {
     setShuffledQuestions(shuffleArray(QUESTIONS));
+
+    // Check for admin mode
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('admin') === 'true') {
+      setIsAdmin(true);
+    }
   }, []);
 
   const totalQ = QUESTIONS.length;
@@ -637,6 +645,13 @@ export default function SuiviQuiz() {
     width: "100%",
     margin: "0 auto",
   };
+
+  if (isAdmin) {
+    return <AdminDashboard onBack={() => {
+      setIsAdmin(false);
+      window.history.replaceState({}, '', window.location.pathname);
+    }} />;
+  }
 
   return (
     <div ref={containerRef} style={{
