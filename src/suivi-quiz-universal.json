@@ -1,0 +1,514 @@
+{
+  "quiz": {
+    "title": "Quiz Certification Suivi",
+    "description": "30 questions pour tester tes connaissances sur la plateforme Suivi. Découvre ton niveau et décroche ton badge de certification !",
+    "version": "1.0.0",
+    "author": "Visiativ",
+    "language": "fr",
+    "passingScore": 60,
+    "showExplanations": true,
+    "shuffleQuestions": true,
+    "shuffleOptions": false
+  },
+  "levels": [
+    {
+      "id": "newbie",
+      "name": "Touriste Égaré",
+      "emoji": "🫠",
+      "minPercent": 0,
+      "maxPercent": 19,
+      "description": "Alors comme ça, on découvre Suivi ? T'inquiète, on était tous des touristes un jour. File sur la doc et reviens nous impressionner !"
+    },
+    {
+      "id": "explorer",
+      "name": "Singe Savant",
+      "emoji": "🐒",
+      "minPercent": 20,
+      "maxPercent": 39,
+      "description": "Pas mal ! Tu commences à piger le truc. Encore quelques bananes (pardon, boards) et tu seras dangereux."
+    },
+    {
+      "id": "builder",
+      "name": "Bidouilleur Pro",
+      "emoji": "🔧",
+      "minPercent": 40,
+      "maxPercent": 59,
+      "description": "On peut dire que tu gères ! Tes collègues commencent à te demander des conseils. La gloire, quoi."
+    },
+    {
+      "id": "master",
+      "name": "Sorcier des Boards",
+      "emoji": "🧙‍♂️",
+      "minPercent": 60,
+      "maxPercent": 79,
+      "description": "Abracadabra ! Tes boards sont des œuvres d'art. Les moldus de ton équipe te vénèrent en secret."
+    },
+    {
+      "id": "legend",
+      "name": "Dieu du Suivi",
+      "emoji": "👑",
+      "minPercent": 80,
+      "maxPercent": 100,
+      "description": "Prosternez-vous ! Tu connais Suivi mieux que ceux qui l'ont codé. On hésite à te proposer un job."
+    }
+  ],
+  "categories": [
+    { "id": "fondamentaux", "name": "Fondamentaux", "color": "#006D77" },
+    { "id": "vues", "name": "Vues", "color": "#0E9F6E" },
+    { "id": "attributs", "name": "Attributs", "color": "#71D6C3" },
+    { "id": "pricing", "name": "Pricing & Plans", "color": "#B868FD" },
+    { "id": "avance", "name": "Avancé", "color": "#5465FF" }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "category": "fondamentaux",
+      "difficulty": 1,
+      "question": "Suivi est une plateforme SaaS qui permet de :",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Créer des mini-applications visuelles sans coder", "isCorrect": true },
+        { "id": "b", "text": "Développer des applications mobiles natives", "isCorrect": false },
+        { "id": "c", "text": "Gérer uniquement des feuilles de calcul", "isCorrect": false },
+        { "id": "d", "text": "Faire de la comptabilité d'entreprise", "isCorrect": false }
+      ],
+      "explanation": "Suivi est une plateforme SaaS française qui permet aux équipes de créer, organiser et partager leurs données sous forme de mini-applications visuelles sans coder.",
+      "points": 1
+    },
+    {
+      "id": 2,
+      "category": "fondamentaux",
+      "difficulty": 1,
+      "question": "Quel est le concept de base qui regroupe un ensemble de boards ou de portails dans Suivi ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Le Projet", "isCorrect": false },
+        { "id": "b", "text": "L'Espace de travail (Workspace)", "isCorrect": true },
+        { "id": "c", "text": "Le Dashboard", "isCorrect": false },
+        { "id": "d", "text": "Le Template", "isCorrect": false }
+      ],
+      "explanation": "L'Espace de travail (ou Workspace) est l'objet de base dans Suivi. Il regroupe un ensemble de boards ou de portails, avec des droits d'accès définis par invitation de membres.",
+      "points": 1
+    },
+    {
+      "id": 3,
+      "category": "fondamentaux",
+      "difficulty": 1,
+      "question": "Dans Suivi, qu'est-ce qu'un « Élément » ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Un widget graphique du dashboard", "isCorrect": false },
+        { "id": "b", "text": "Une ligne de données (comme dans Excel ou un enregistrement de base de données)", "isCorrect": true },
+        { "id": "c", "text": "Un attribut de type texte", "isCorrect": false },
+        { "id": "d", "text": "Un connecteur vers une API externe", "isCorrect": false }
+      ],
+      "explanation": "Un Élément correspond à une ligne de données (comme dans Excel) ou un enregistrement de base de données. Selon la vue, il peut apparaître comme une carte (Kanban), une ligne (Tableau), etc.",
+      "points": 1
+    },
+    {
+      "id": 4,
+      "category": "fondamentaux",
+      "difficulty": 1,
+      "question": "Quelle est la première étape pour bien démarrer avec Suivi ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Configurer les connecteurs API", "isCorrect": false },
+        { "id": "b", "text": "Créer un espace de travail", "isCorrect": true },
+        { "id": "c", "text": "Installer un plugin", "isCorrect": false },
+        { "id": "d", "text": "Importer une base de données SQL", "isCorrect": false }
+      ],
+      "explanation": "La première étape est de créer un espace de travail, puis de créer un board ou un portail selon vos besoins.",
+      "points": 1
+    },
+    {
+      "id": 5,
+      "category": "fondamentaux",
+      "difficulty": 1,
+      "question": "Quelle entreprise édite Suivi ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Atlassian", "isCorrect": false },
+        { "id": "b", "text": "Visiativ", "isCorrect": true },
+        { "id": "c", "text": "Bazen Agency", "isCorrect": false },
+        { "id": "d", "text": "Microsoft", "isCorrect": false }
+      ],
+      "explanation": "Suivi est édité par Visiativ Software. Bazen Agency a conçu les brand guidelines, mais l'éditeur du produit est bien Visiativ.",
+      "points": 1
+    },
+    {
+      "id": 6,
+      "category": "fondamentaux",
+      "difficulty": 1,
+      "question": "Quels sont les 2 concepts principaux de Suivi pour structurer les données ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Board et Portail", "isCorrect": true },
+        { "id": "b", "text": "Page et Widget", "isCorrect": false },
+        { "id": "c", "text": "Workspace et Template", "isCorrect": false },
+        { "id": "d", "text": "Vue et Attribut", "isCorrect": false }
+      ],
+      "explanation": "Le Board (ensemble d'éléments de données) et le Portail (application structurée mêlant boards et contenus) sont les 2 concepts principaux de Suivi.",
+      "points": 1
+    },
+    {
+      "id": 7,
+      "category": "vues",
+      "difficulty": 2,
+      "question": "Combien de types de vues différentes Suivi propose-t-il pour un board ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "5", "isCorrect": false },
+        { "id": "b", "text": "8", "isCorrect": false },
+        { "id": "c", "text": "13", "isCorrect": true },
+        { "id": "d", "text": "20", "isCorrect": false }
+      ],
+      "explanation": "Suivi propose 13 vues différentes : Tableau, Kanban, Planning, Formulaire, Carte, Gantt, Feuille de route, Liste/Détails, Calendrier, Dashboard, Bento, Matrice, et Tableau récapitulatif.",
+      "points": 1
+    },
+    {
+      "id": 8,
+      "category": "vues",
+      "difficulty": 2,
+      "question": "Quelle vue est idéale pour afficher un nombre limité d'éléments clés (KPIs, priorités) dans un espace compact sans défilement ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Vue Kanban", "isCorrect": false },
+        { "id": "b", "text": "Vue Matrice", "isCorrect": false },
+        { "id": "c", "text": "Vue Bento", "isCorrect": true },
+        { "id": "d", "text": "Vue Dashboard", "isCorrect": false }
+      ],
+      "explanation": "La vue Bento présente les éléments sous forme de compartiments modulaires. Elle offre une vision compacte qui s'adapte automatiquement pour ne jamais scroller, idéale pour les KPIs.",
+      "points": 1
+    },
+    {
+      "id": 9,
+      "category": "vues",
+      "difficulty": 2,
+      "question": "Pour utiliser la vue Carte (Map), quel type d'attribut est indispensable dans le board ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Attribut Date", "isCorrect": false },
+        { "id": "b", "text": "Attribut Localisation", "isCorrect": true },
+        { "id": "c", "text": "Attribut Nombre", "isCorrect": false },
+        { "id": "d", "text": "Attribut Lien", "isCorrect": false }
+      ],
+      "explanation": "La vue Carte nécessite impérativement un attribut de type Localisation permettant de fournir un positionnement géographique de chaque élément.",
+      "points": 1
+    },
+    {
+      "id": 10,
+      "category": "vues",
+      "difficulty": 2,
+      "question": "Quelle vue est aussi appelée « swimlane » et permet de cartographier un processus ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Vue Gantt", "isCorrect": false },
+        { "id": "b", "text": "Vue Planning", "isCorrect": false },
+        { "id": "c", "text": "Vue Feuille de route", "isCorrect": true },
+        { "id": "d", "text": "Vue Liste/Détails", "isCorrect": false }
+      ],
+      "explanation": "La vue Feuille de route (ou swimlane) permet de présenter un diagramme fonctionnel de cartographie de processus, avec un enchaînement strictement horizontal.",
+      "points": 1
+    },
+    {
+      "id": 11,
+      "category": "vues",
+      "difficulty": 2,
+      "question": "Quelle vue permet de construire des graphiques statistiques à partir de widgets ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Vue Tableau récapitulatif", "isCorrect": false },
+        { "id": "b", "text": "Vue Dashboard", "isCorrect": true },
+        { "id": "c", "text": "Vue Matrice", "isCorrect": false },
+        { "id": "d", "text": "Vue Bento", "isCorrect": false }
+      ],
+      "explanation": "La vue Dashboard présente des graphiques de statistiques basés sur les données du board ou des données externes. Elle utilise des widgets (anneau, barres, courbes, nombre, etc.).",
+      "points": 1
+    },
+    {
+      "id": 12,
+      "category": "vues",
+      "difficulty": 2,
+      "question": "La vue Formulaire dans Suivi sert principalement à :",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Afficher des statistiques", "isCorrect": false },
+        { "id": "b", "text": "Proposer un formulaire d'ajout d'éléments, y compris pour des utilisateurs externes", "isCorrect": true },
+        { "id": "c", "text": "Exporter des données en CSV", "isCorrect": false },
+        { "id": "d", "text": "Créer des relations entre boards", "isCorrect": false }
+      ],
+      "explanation": "La vue Formulaire propose un formulaire pour l'ajout de nouveaux éléments, accessible même par des utilisateurs externes. Les champs peuvent être obligatoires ou avoir des valeurs par défaut.",
+      "points": 1
+    },
+    {
+      "id": 13,
+      "category": "vues",
+      "difficulty": 2,
+      "question": "La vue Tableau récapitulatif peut se présenter sous deux formes. Lesquelles ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Grille et Carte", "isCorrect": false },
+        { "id": "b", "text": "Tableau et Arbre", "isCorrect": true },
+        { "id": "c", "text": "Liste et Diagramme", "isCorrect": false },
+        { "id": "d", "text": "Kanban et Planning", "isCorrect": false }
+      ],
+      "explanation": "La vue Tableau récapitulatif peut se présenter sous forme de tableau (avec regroupements) ou sous forme d'arbre (avec nœuds pliables).",
+      "points": 1
+    },
+    {
+      "id": 14,
+      "category": "vues",
+      "difficulty": 2,
+      "question": "Quelle vue présente les éléments sous la forme d'un diagramme matriciel avec deux axes et une représentation graphique pondérée ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Vue Dashboard", "isCorrect": false },
+        { "id": "b", "text": "Vue Bento", "isCorrect": false },
+        { "id": "c", "text": "Vue Matrice", "isCorrect": true },
+        { "id": "d", "text": "Vue Feuille de route", "isCorrect": false }
+      ],
+      "explanation": "La vue Matrice présente les éléments sous forme de diagramme matriciel avec deux axes valorisés et une représentation plus ou moins importante selon le poids de chaque élément.",
+      "points": 1
+    },
+    {
+      "id": 15,
+      "category": "attributs",
+      "difficulty": 3,
+      "question": "Quelles sont les 3 familles d'attributs dans Suivi ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Texte, Nombre, Date", "isCorrect": false },
+        { "id": "b", "text": "Contenus de données, Relationnels, Système", "isCorrect": true },
+        { "id": "c", "text": "Simples, Complexes, Calculés", "isCorrect": false },
+        { "id": "d", "text": "Primaires, Secondaires, Tertiaires", "isCorrect": false }
+      ],
+      "explanation": "Les 3 familles sont : Attributs de contenus de données (Texte, Nombre, Date...), Attributs relationnels (Relation, Lookup, Lien vers un board), Attributs système (Numéro auto, Date de création...).",
+      "points": 1
+    },
+    {
+      "id": 16,
+      "category": "attributs",
+      "difficulty": 3,
+      "question": "L'attribut « Lookup » permet de :",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Rechercher du texte dans tous les boards", "isCorrect": false },
+        { "id": "b", "text": "Afficher en lecture seule une donnée provenant d'une relation avec un autre board", "isCorrect": true },
+        { "id": "c", "text": "Créer un lien hypertexte cliquable", "isCorrect": false },
+        { "id": "d", "text": "Faire un calcul automatique sur les éléments", "isCorrect": false }
+      ],
+      "explanation": "Le Lookup permet de présenter dans le board courant une donnée provenant d'une relation, en lecture seule. La donnée ne peut être modifiée que dans le board source.",
+      "points": 1
+    },
+    {
+      "id": 17,
+      "category": "attributs",
+      "difficulty": 3,
+      "question": "L'attribut « Vote » dans Suivi peut fonctionner de quelle(s) manière(s) ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Uniquement J'aime", "isCorrect": false },
+        { "id": "b", "text": "J'aime / Je n'aime pas OU attribution d'une note", "isCorrect": true },
+        { "id": "c", "text": "Uniquement notation étoilée", "isCorrect": false },
+        { "id": "d", "text": "Vote par classement de préférences", "isCorrect": false }
+      ],
+      "explanation": "L'attribut Vote peut être de type J'aime/Je n'aime pas ou attribution d'une note. Chaque membre ne peut voter qu'une seule fois et le vote peut être clos par l'administrateur.",
+      "points": 1
+    },
+    {
+      "id": 18,
+      "category": "attributs",
+      "difficulty": 3,
+      "question": "L'attribut « Checklist / Jalons » permet de définir des éléments qui passent par combien d'états ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "2 états (fait / pas fait)", "isCorrect": false },
+        { "id": "b", "text": "3 états (à faire, en cours, terminée)", "isCorrect": true },
+        { "id": "c", "text": "4 états (planifié, en cours, en revue, terminé)", "isCorrect": false },
+        { "id": "d", "text": "5 états personnalisables", "isCorrect": false }
+      ],
+      "explanation": "Chaque jalon de la Checklist peut passer par 3 états : à faire, en cours, terminée. Les jalons peuvent prendre des apparences différentes (case cochée ou losange).",
+      "points": 1
+    },
+    {
+      "id": 19,
+      "category": "attributs",
+      "difficulty": 3,
+      "question": "L'attribut « Nombre » dans Suivi peut prendre plusieurs formes. Laquelle n'en fait PAS partie ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Barre de progression en %", "isCorrect": false },
+        { "id": "b", "text": "Notation avec pictogrammes (étoiles)", "isCorrect": false },
+        { "id": "c", "text": "Formule de calcul type Excel", "isCorrect": true },
+        { "id": "d", "text": "Score", "isCorrect": false }
+      ],
+      "explanation": "L'attribut Nombre peut être : nombre entier/décimal, progression %, durée, notation avec pictogrammes, ou score. Les formules de calcul Excel ne font pas partie des options.",
+      "points": 1
+    },
+    {
+      "id": 20,
+      "category": "attributs",
+      "difficulty": 3,
+      "question": "Quel attribut permet d'établir un lien vers une vue d'un board dans un autre espace de travail ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Relation", "isCorrect": false },
+        { "id": "b", "text": "Lookup", "isCorrect": false },
+        { "id": "c", "text": "Lien vers un board", "isCorrect": true },
+        { "id": "d", "text": "Lien (URL)", "isCorrect": false }
+      ],
+      "explanation": "L'attribut « Lien vers un board » permet d'établir un lien vers une vue d'un board pouvant se trouver dans un autre espace de travail.",
+      "points": 1
+    },
+    {
+      "id": 21,
+      "category": "pricing",
+      "difficulty": 4,
+      "question": "Combien de plans tarifaires Suivi propose-t-il ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "3 (Free, Pro, Enterprise)", "isCorrect": false },
+        { "id": "b", "text": "4 (Free, Team, Business, Enterprise)", "isCorrect": true },
+        { "id": "c", "text": "2 (Free, Premium)", "isCorrect": false },
+        { "id": "d", "text": "5 (Starter, Basic, Pro, Business, Enterprise)", "isCorrect": false }
+      ],
+      "explanation": "Suivi propose 4 plans : Free (0€), Team (10€/siège/mois), Business (20€/siège/mois) et Enterprise (45€/siège/mois).",
+      "points": 1
+    },
+    {
+      "id": 22,
+      "category": "pricing",
+      "difficulty": 4,
+      "question": "Dans le plan Free de Suivi, combien d'éditeurs et de viewers maximum ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "1 éditeur, 5 viewers", "isCorrect": false },
+        { "id": "b", "text": "2 éditeurs, 20 viewers", "isCorrect": true },
+        { "id": "c", "text": "5 éditeurs, 50 viewers", "isCorrect": false },
+        { "id": "d", "text": "Illimités", "isCorrect": false }
+      ],
+      "explanation": "Le plan Free inclut jusqu'à 2 éditeurs et 20 viewers, avec 500MB de stockage, 2 workspaces et 10 boards.",
+      "points": 1
+    },
+    {
+      "id": 23,
+      "category": "pricing",
+      "difficulty": 4,
+      "question": "Le générateur PowerPoint est disponible à partir de quel plan ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Free", "isCorrect": false },
+        { "id": "b", "text": "Team", "isCorrect": false },
+        { "id": "c", "text": "Business", "isCorrect": true },
+        { "id": "d", "text": "Enterprise", "isCorrect": false }
+      ],
+      "explanation": "Le générateur PowerPoint est disponible à partir du plan Business (20€/siège/mois). Il n'est pas inclus dans Free ni Team.",
+      "points": 1
+    },
+    {
+      "id": 24,
+      "category": "pricing",
+      "difficulty": 4,
+      "question": "L'accès API et l'intégration PowerBI sont réservés à quel plan ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Team et supérieurs", "isCorrect": false },
+        { "id": "b", "text": "Business et supérieurs", "isCorrect": false },
+        { "id": "c", "text": "Enterprise uniquement", "isCorrect": true },
+        { "id": "d", "text": "Tous les plans", "isCorrect": false }
+      ],
+      "explanation": "L'accès API, l'intégration PowerBI, le SSO personnalisé et le Customer Success Manager sont exclusifs au plan Enterprise.",
+      "points": 1
+    },
+    {
+      "id": 25,
+      "category": "pricing",
+      "difficulty": 4,
+      "question": "Le Guest Access (accès invité éditeur) coûte combien ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Gratuit sur tous les plans", "isCorrect": false },
+        { "id": "b", "text": "5€/guest sur Business et Enterprise", "isCorrect": false },
+        { "id": "c", "text": "12€/guest sur Business et Enterprise", "isCorrect": true },
+        { "id": "d", "text": "Uniquement en Enterprise, sans surcoût", "isCorrect": false }
+      ],
+      "explanation": "Le Guest Access éditeur est facturé 12€/guest et est disponible à partir du plan Business. L'accès guest lecteur est inclus dans Business et Enterprise.",
+      "points": 1
+    },
+    {
+      "id": 26,
+      "category": "avance",
+      "difficulty": 5,
+      "question": "Un Portail dans Suivi sert principalement à :",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Stocker des fichiers PDF", "isCorrect": false },
+        { "id": "b", "text": "Réaliser une application structurée mêlant vues de boards et contenus rédactionnels", "isCorrect": true },
+        { "id": "c", "text": "Créer des modèles de documents Word", "isCorrect": false },
+        { "id": "d", "text": "Gérer les droits utilisateurs", "isCorrect": false }
+      ],
+      "explanation": "Le Portail permet de réaliser une application structurée mêlant les informations des boards et des contenus annexes, pour fournir une présentation structurée avec vues partagées et pages rédactionnelles.",
+      "points": 1
+    },
+    {
+      "id": 27,
+      "category": "avance",
+      "difficulty": 5,
+      "question": "Pour créer un board dans Suivi, quelle méthode n'est PAS disponible ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Créer depuis un modèle existant", "isCorrect": false },
+        { "id": "b", "text": "Importer depuis un fichier CSV", "isCorrect": false },
+        { "id": "c", "text": "Importer depuis un fichier JSON d'export", "isCorrect": false },
+        { "id": "d", "text": "Importer directement depuis une base SQL", "isCorrect": true }
+      ],
+      "explanation": "On peut créer un board depuis un modèle, par import CSV, par import JSON, ou un board vide. L'import direct depuis une base SQL n'est pas proposé.",
+      "points": 1
+    },
+    {
+      "id": 28,
+      "category": "avance",
+      "difficulty": 5,
+      "question": "Le connecteur Azure DevOps est disponible à partir de quel plan ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Free", "isCorrect": false },
+        { "id": "b", "text": "Team", "isCorrect": false },
+        { "id": "c", "text": "Business", "isCorrect": true },
+        { "id": "d", "text": "Enterprise", "isCorrect": false }
+      ],
+      "explanation": "Le connecteur Azure DevOps est disponible à partir du plan Business, qui inclut également les connecteurs et le générateur PowerPoint.",
+      "points": 1
+    },
+    {
+      "id": 29,
+      "category": "avance",
+      "difficulty": 5,
+      "question": "Quel type de données peut alimenter un widget de la vue Dashboard en plus des données du board ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Des données d'une base MongoDB", "isCorrect": false },
+        { "id": "b", "text": "Des données externes via une connexion HTTPS", "isCorrect": true },
+        { "id": "c", "text": "Des données d'un Google Sheet", "isCorrect": false },
+        { "id": "d", "text": "Des données d'un fichier Excel local", "isCorrect": false }
+      ],
+      "explanation": "La vue Dashboard peut exploiter les données des éléments du board OU des données externes issues d'une connexion HTTPS.",
+      "points": 1
+    },
+    {
+      "id": 30,
+      "category": "avance",
+      "difficulty": 5,
+      "question": "Quel template Suivi permet de piloter la conformité aux normes ISO 27001, NIS2 et aux référentiels ANSSI ?",
+      "type": "single_choice",
+      "options": [
+        { "id": "a", "text": "Template Pilotage - Plan d'action", "isCorrect": false },
+        { "id": "b", "text": "Template Gouvernance - Audit interne", "isCorrect": false },
+        { "id": "c", "text": "Template Cyber Sécurité - Mise en conformité", "isCorrect": true },
+        { "id": "d", "text": "Template Qualité - Certification ISO", "isCorrect": false }
+      ],
+      "explanation": "Le template « Cyber Sécurité - Mise en conformité » permet de piloter la conformité cybersécurité (ISO 27001, NIS2, ANSSI, DGA) avec exigences, preuves, avancement et priorisation.",
+      "points": 1
+    }
+  ]
+}
